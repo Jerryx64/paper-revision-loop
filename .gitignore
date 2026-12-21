@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.db-*
+*.jsonl
+*.log
+*.pdf
+*.doc*
+*.ppt*
+*.zip
+*.env
+.env*
+.local/
+.DS_Store

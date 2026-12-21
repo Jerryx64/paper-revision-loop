@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "name": "单路检索",
+    "dataset": "虚构语音检索集 A",
+    "split": "test",
+    "protocol": "v1，同一批音频和查询，按查询计数，AP 使用完整排序",
+    "false_positives": 40,
+    "timing": "设备 A，单请求串行，从读取特征到返回结果，均值",
+    "ap_pct": 60.00,
+    "hits": 840,
+    "latency_ms": 24
+  },
+  "candidate": {
+    "name": "双路检索与重排",
+    "dataset": "虚构语音检索集 A",
+    "split": "test",
+    "protocol": "v1，同一批音频和查询，按查询计数，AP 使用完整排序",
+    "false_positives": 40,
+    "timing": "设备 A，单请求串行，从读取特征到返回结果，均值",
+    "ap_pct": 61.50,
+    "hits": 836,
+    "latency_ms": 27
+  },
+  "changes": ["增加第二条检索路径", "对候选结果重排"],
+  "gained": 10,
+  "lost": 14,
+  "ci95": {"ap_pp": [0.30, 2.50], "hits": [-15, 7]},
+  "reported": {
+    "ap_pp": 1.50,
+    "ap_relative_pct": 2.50,
+    "hits": -4,
+    "latency_ms": 3.00,
+    "latency_relative_pct": 12.50
+  }
+}

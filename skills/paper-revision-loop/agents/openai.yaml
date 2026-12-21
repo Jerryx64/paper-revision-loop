@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文写作与多轮复审"
+  short_description: "按导师与审稿意见核查创新必要性、全文主线和证据，逐轮追踪修改结果"
+  default_prompt: "请用 $paper-revision-loop 对当前稿做一次导师和审稿人双重复审，先只给优先级、证据和阶段建议。"
